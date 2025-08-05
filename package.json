@@ -1,0 +1,26 @@
+{
+  "name": "socket-dados",
+  "version": "1.0.0",
+  "description": "¡Hola! Qué bueno que estés aprendiendo **TypeScript** y **Socket.IO**, son herramientas muy potentes para hacer aplicaciones en tiempo real. Aquí te dejo algunas ideas de proyectos pequeños para que practiques y pongas a prueba lo que estás aprendiendo:",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev":"tsx watch src/index.ts",
+    "build":"tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.2.0",
+    "tsx": "^4.20.3",
+    "typescript": "^5.9.2"
+  }
+}
